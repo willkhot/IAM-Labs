@@ -8,6 +8,10 @@ This is my eleventh SC-300 lab. It was a short one, mostly concepts, plus a look
 
 The big takeaway is that Defender for Identity is managed from the cloud but needs a **sensor** running on-prem, on a server that can see Active Directory. I don't have a sensor connected yet, so this write-up covers how it works and where things are set up.
 
+## Architecture
+
+![Architecture: on-premises sensors sending activity to Microsoft Defender for Identity in the cloud](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Understand what Defender for Identity protects and how it detects threats

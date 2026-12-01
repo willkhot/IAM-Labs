@@ -10,6 +10,10 @@ I created a review of the **SOC** group where each member's **manager** decides 
 
 The big takeaway is that access reviews fight **stale access**. People change roles, projects end, and outside collaborators finish their work, but their access sticks around unless someone checks.
 
+## Architecture
+
+![Architecture: planning a review, the SOC group access review, and its outcome](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Understand what access reviews are and when they're useful

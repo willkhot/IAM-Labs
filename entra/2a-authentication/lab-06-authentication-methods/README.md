@@ -10,6 +10,10 @@ I compared the methods from weakest to strongest, learned how the passwordless o
 
 The big takeaway is that the strongest methods are also the easiest ones for users. Passwordless sign-in is both more secure and more convenient than a password plus a code.
 
+## Architecture
+
+![Architecture: authentication method strength from bad to best, the Entra ID settings, and the reports](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Rank authentication methods from bad to best

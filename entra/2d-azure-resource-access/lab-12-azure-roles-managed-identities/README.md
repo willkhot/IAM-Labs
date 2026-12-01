@@ -10,6 +10,10 @@ The second half is about **managed identities**, which give an Azure resource it
 
 The big takeaway is that Entra roles and Azure roles are separate systems. Being a Global Administrator doesn't automatically give you access to Azure resources, and being an Owner in Azure doesn't give you any power in Entra.
 
+## Architecture
+
+![Architecture: Azure RBAC scope and roles, and a user-assigned managed identity assigned to a virtual machine](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Understand the difference between Entra roles and Azure roles

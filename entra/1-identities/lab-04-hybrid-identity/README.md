@@ -8,6 +8,10 @@ This lab is mostly concepts. I don't have an on-prem Active Directory server, so
 
 The big takeaway is that the three sign-in methods differ in **where the password is checked**. The more that stays on-prem, the more servers there are to run, and the more can break if on-prem goes down.
 
+## Architecture
+
+![Architecture: on-premises Active Directory synced to Entra ID, and where the password is checked for each sign-in method](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Understand what hybrid identity is and what gets synced from on-prem to the cloud

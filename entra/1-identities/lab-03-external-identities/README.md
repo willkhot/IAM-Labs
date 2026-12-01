@@ -8,6 +8,10 @@ This is my third SC-300 lab. Like the first two labs, I did everything in my own
 
 The big takeaway is that guests are real accounts in your directory, so they need the same care as employees. The default settings are pretty open (anyone in the company can invite a guest from any domain), and a real company would want to tighten them.
 
+## Architecture
+
+![Architecture: external user invited as a guest, the settings that control outside access, and trust with another Entra tenant](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Understand the four kinds of users: internal and external, member and guest

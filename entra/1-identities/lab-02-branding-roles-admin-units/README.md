@@ -8,6 +8,10 @@ First I branded the sign-in page with a favicon, a background image, and a welco
 
 The big takeaway is **least privilege for admins**. Instead of making everyone a Global Administrator, you give people the smallest built-in role that fits, make a custom role if none of them fit, and limit where the role applies with an administrative unit.
 
+## Architecture
+
+![Architecture: company branding, Entra roles, a custom role, and an administrative unit scoped to the St. Louis team](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Customize the Entra sign-in experience with company branding

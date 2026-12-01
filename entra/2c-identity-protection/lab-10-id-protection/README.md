@@ -10,6 +10,10 @@ Most of this lab was reading about the roles, licensing, and the different risk 
 
 The big takeaway is that sign-in risk and user risk are different problems with different fixes. A risky sign-in can usually be cleared with a strong MFA prompt, but a risky user probably has a leaked password, so they need to secure the account.
 
+## Architecture
+
+![Architecture: risk detections scored by ID Protection and used by two Conditional Access policies](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Know which roles can view, manage, and act on ID Protection

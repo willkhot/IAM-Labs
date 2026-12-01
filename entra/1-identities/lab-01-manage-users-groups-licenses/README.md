@@ -8,6 +8,10 @@ I created a user, looked at what Entra stores about them, then deleted them and 
 
 The big takeaway is that most of this is about keeping identities clean from day one. If users are created with the right properties and put in the right groups, licenses and access can mostly be handled through groups, so fewer things have to be done user by user.
 
+## Architecture
+
+![Architecture: admin managing users, groups, and custom security attributes in Entra ID, with licenses in the Microsoft 365 admin center](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Create, view, disable, and delete users in the Microsoft Entra admin center

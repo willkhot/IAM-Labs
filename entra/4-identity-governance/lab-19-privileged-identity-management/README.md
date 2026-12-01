@@ -13,6 +13,10 @@ I used PIM in three places:
 
 I also looked at PIM alerts, access reviews on roles, and the audit history. My [Zero Trust PIM lab](../../../labs/privileged-access/lab-03-pim-phishing-resistant-mfa/) uses PIM on my own admin account, and this lab walks through the PIM features from the course.
 
+## Architecture
+
+![Architecture: admin assigns eligible roles in PIM for Entra roles, groups, and Azure resources; the user activates them for a limited time; alerts, reviews, and audit history monitor it](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Understand just-in-time and just-enough access

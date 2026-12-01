@@ -8,6 +8,10 @@ In [Lab 15](../lab-15-app-registration/) I registered an app called **AskBamCoHR
 
 The big takeaway is how the three app settings work together. **Unassigned users can never see an app in My Apps**, even when "Visible to users" is on. I tested this with a test user, who couldn't see AskBamCoHR until I assigned them to it.
 
+## Architecture
+
+![Architecture: enterprise app settings, user assignment, and what a test user sees in My Apps](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Understand the application ID and the object ID

@@ -10,6 +10,10 @@ After that I set up **password protection**, which stops users from picking weak
 
 The big takeaway is that disabling an account isn't enough by itself. A user who is already signed in can keep working until their tokens run out, so you also have to revoke their sessions and reset the password.
 
+## Architecture
+
+![Architecture: disabling a user, revoking sessions, resetting the password, and password protection and smart lockout](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Know the steps for shutting down an account, for cloud users and hybrid users

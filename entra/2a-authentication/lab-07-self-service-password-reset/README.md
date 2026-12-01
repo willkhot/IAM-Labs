@@ -10,6 +10,10 @@ I turned SSPR on for one security group, set how many verification methods a use
 
 The big takeaway is that SSPR is only as safe as the methods it accepts. That's why it asks for two methods, and why easy-to-guess options like security questions are on the way out.
 
+## Architecture
+
+![Architecture: SSPR policy in Entra ID and the user's reset flow](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Know which licenses include SSPR

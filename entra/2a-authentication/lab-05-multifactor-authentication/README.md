@@ -10,6 +10,10 @@ I looked at where MFA is managed in the Entra admin center, checked which authen
 
 The big takeaway is that MFA has two sides. The admin decides which methods are allowed and who has to register, but each user still has to set up their own method. The registration campaign is what connects the two.
 
+## Architecture
+
+![Architecture: admin MFA settings in Entra ID and what the user registers and manages](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Explain what MFA is and the three kinds of authentication factors

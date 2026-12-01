@@ -10,6 +10,10 @@ I created a **SecOps** catalog, built a **Security Analyst** access package with
 
 The big takeaway is that one approved request handles all the access, and the package's policy decides who can request it, who approves it, and how long it lasts. That's just enough access, just in time.
 
+## Architecture
+
+![Architecture: SecOps catalog and Security Analyst access package granting access to a group and two apps](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Understand identity lifecycle management and why entitlement management helps

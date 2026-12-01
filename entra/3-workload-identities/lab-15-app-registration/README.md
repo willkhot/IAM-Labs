@@ -8,6 +8,10 @@ This is my fifteenth SC-300 lab. I did it in my own Microsoft Entra tenant for t
 
 The big takeaway is the difference between the **application object** and the **service principal**. The application object is the master copy of the app, and a service principal is that app's identity inside a specific tenant. The app registration says what an app wants, and each tenant decides what to actually grant it.
 
+## Architecture
+
+![Architecture: application object in the home tenant, service principal in each tenant, and Microsoft Graph permissions](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Know which roles can manage applications

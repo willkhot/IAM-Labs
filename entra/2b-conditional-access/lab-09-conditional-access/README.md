@@ -8,6 +8,10 @@ There wasn't much hands-on work in this one. It was mostly a walkthrough of ever
 
 The big takeaway is that Conditional Access is basically an **if/then statement**. If a sign-in matches certain signals (who, what app, where, what device, how risky), then Entra allows it, asks for more proof, or blocks it.
 
+## Architecture
+
+![Architecture: sign-in signals evaluated by a Conditional Access policy, leading to allow, require MFA, or block](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Understand why to move from security defaults to Conditional Access

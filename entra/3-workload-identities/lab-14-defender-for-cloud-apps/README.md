@@ -10,6 +10,10 @@ I looked at the ways to get data into Defender for Cloud Apps, uploaded a practi
 
 The big takeaway is **shadow IT**. These are apps people use that admins can't see. Defender for Cloud Apps can only find them if you feed it traffic data, like firewall or proxy logs.
 
+## Architecture
+
+![Architecture: data sources feeding Cloud Discovery in Defender for Cloud Apps, and the policies that act on the results](screenshots/00-architecture.png)
+
 ## Objectives
 
 - Understand the Defender for Cloud Apps architecture and what a CASB does
