@@ -59,6 +59,7 @@ Documenting what I'm learning as I study for SC-300.
 | 17 | [Entitlement Management in Microsoft Entra ID](entra/4-identity-governance/lab-17-entitlement-management/) | Identity lifecycle, catalogs, access packages, resource roles, request policies, approvals, requestor questions, expiration, access reviews, My Access requests, separation of duties, connected organizations, lifecycle of external users |
 | 18 | [Access Reviews in Microsoft Entra ID](entra/4-identity-governance/lab-18-access-reviews/) | Access reviews, planning a review, resource vs catalog templates, group review scope, manager reviewers, fallback reviewer, recurrence, auto-apply results, reviewer decision helpers |
 | 19 | [Privileged Identity Management (PIM) in Microsoft Entra ID](entra/4-identity-governance/lab-19-privileged-identity-management/) | Just-in-time and just-enough access, eligible vs active assignments, assigning an eligible Entra role, role settings, activation with MFA and justification, alerts, access reviews on roles, PIM for Groups, PIM for Azure resources, audit history |
+| 20 | [Monitor and Maintain Microsoft Entra ID](entra/4-identity-governance/lab-20-monitor-maintain-entra-id/) | Log retention by license, sign-in logs, audit logs, downloading and exporting logs, diagnostic settings, Usage & insights, Log Analytics and KQL, Identity Secure Score |
 
 ## [Labs](labs/)
 
