@@ -120,6 +120,12 @@ I signed in as a test user who is a member of the **SSPR Users** group, through 
 
 The user was able to reset their own password without an admin getting involved.
 
+```text
+ Sign-in page ─► Forgot my password ─► Who are you? ─► Verify identity ─► Choose new password ─► Finish
+                                                      (Authenticator
+                                                       number match)
+```
+
 > **It only asked for one method.** The top of the page says "verification step 1 ✓ > choose a new password", with no step 2. I had just changed **Number of methods required to reset** from 1 to 2 right before testing, and the change hadn't synced yet, so the reset still used the old setting. SSPR changes can take a while to apply. With 2 methods required, the page should show "verification step 1 > verification step 2 > choose a new password".
 
 ---

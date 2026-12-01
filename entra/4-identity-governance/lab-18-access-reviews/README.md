@@ -53,6 +53,13 @@ Before creating one, decide four things:
 
 Reviewers can be resource owners, delegates, managers, specific people, or the users themselves (self-attestation). Reviewers are notified by email, and you can add a custom message to clarify what's expected. A review can also be piloted with a smaller group before rolling it out wider.
 
+```text
+ Plan ─► Create the review ─► Reviewers are notified ─► Reviewers decide ─► Results are applied ─► Repeats
+ what,   scope, reviewers,    email and reminders        keep or remove       automatically or       on the
+ who,    schedule                                                             manually               schedule
+ how often, who decides
+```
+
 ---
 
 ## Task 3 — Creating an Access Review
@@ -148,7 +155,7 @@ I named it **SOC SG Review** with the description "For the group membership." Th
 Reviews for groups, teams, and applications are created here under **Access reviews**. Other types are set up in other places:
 
 - **Access packages:** as part of entitlement management (see [Lab 17](../lab-17-entitlement-management/))
-- **Privileged roles:** access reviews for Privileged Identity Management, like the one covered in my [PIM lab](../../labs/lab-03-pim-phishing-resistant-mfa/)
+- **Privileged roles:** access reviews for Privileged Identity Management, like the one covered in [Lab 19](../lab-19-privileged-identity-management/)
 
 ---
 
@@ -167,4 +174,4 @@ Reviews for groups, teams, and applications are created here under **Access revi
 
 > **Note:** Screenshots are from my personal lab tenant. My admin account and my name where it shows as the fallback reviewer and the notification recipient have been redacted. Bam Co. is a made-up company.
 
-[← Back to Entra ID Labs](../)
+[← Back to Entra ID Labs](../../)

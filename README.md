@@ -51,8 +51,14 @@ Documenting what I'm learning as I study for SC-300.
 | 14 | [Microsoft Defender for Cloud Apps: Cloud Discovery, App Risk, and Policies](entra/3-workload-identities/lab-14-defender-for-cloud-apps/) | CASB, shadow IT, connectors, automatic log upload, log collectors, snapshot reports, custom log parser, app risk scores, sanctioned vs unsanctioned apps, user and IP investigation, policy templates |
 | 15 | [App Registration in Microsoft Entra ID](entra/3-workload-identities/lab-15-app-registration/) | App admin roles, application proxy, application objects vs service principals, multitenant consent flow, registering an app, credentials, optional claims, delegated vs application permissions, admin consent, app roles, manifest, owners |
 | 16 | [Enterprise Apps in Microsoft Entra ID](entra/3-workload-identities/lab-16-enterprise-apps/) | Application ID vs object ID, sign-in/assignment/visibility settings, user assignment with app roles, user and admin consent, permission classifications, application proxy and private network connector, App Gallery, SSO and provisioning, app collections |
-| 17 | [Entitlement Management in Microsoft Entra ID](entra/lab-17-entitlement-management/) | Identity lifecycle, catalogs, access packages, resource roles, request policies, approvals, requestor questions, expiration, access reviews, My Access requests, separation of duties, connected organizations, lifecycle of external users |
-| 18 | [Access Reviews in Microsoft Entra ID](entra/lab-18-access-reviews/) | Access reviews, planning a review, resource vs catalog templates, group review scope, manager reviewers, fallback reviewer, recurrence, auto-apply results, reviewer decision helpers |
+
+### Plan and automate identity governance
+
+| # | Exercise | Topics |
+|---|---|---|
+| 17 | [Entitlement Management in Microsoft Entra ID](entra/4-identity-governance/lab-17-entitlement-management/) | Identity lifecycle, catalogs, access packages, resource roles, request policies, approvals, requestor questions, expiration, access reviews, My Access requests, separation of duties, connected organizations, lifecycle of external users |
+| 18 | [Access Reviews in Microsoft Entra ID](entra/4-identity-governance/lab-18-access-reviews/) | Access reviews, planning a review, resource vs catalog templates, group review scope, manager reviewers, fallback reviewer, recurrence, auto-apply results, reviewer decision helpers |
+| 19 | [Privileged Identity Management (PIM) in Microsoft Entra ID](entra/4-identity-governance/lab-19-privileged-identity-management/) | Just-in-time and just-enough access, eligible vs active assignments, assigning an eligible Entra role, role settings, activation with MFA and justification, alerts, access reviews on roles, PIM for Groups, PIM for Azure resources, audit history |
 
 ## [Labs](labs/)
 

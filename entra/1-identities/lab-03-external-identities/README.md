@@ -133,6 +133,16 @@ Inviting guests one at a time doesn't scale. **Cross-tenant access settings** co
 
 > The default settings can be changed but not deleted, and changing them affects collaboration with **every** other Entra tenant.
 
+```text
+   Tenant B (other organization)                         Tenant A (mine)
+ ┌────────────────────┐   INBOUND: their users in my tenant   ┌────────────────────┐
+ │ Their users        │ ────────────────────────────────────► │ My resources       │
+ └────────────────────┘                                       │                    │
+ ┌────────────────────┐   OUTBOUND: my users in their tenant  │                    │
+ │ Their resources    │ ◄──────────────────────────────────── │ My users           │
+ └────────────────────┘                                       └────────────────────┘
+```
+
 ---
 
 ## Task 4 — Identity Providers

@@ -58,6 +58,20 @@ Here's the example from my notes, using the same user each time:
 | Work laptop, at home | Location | Require MFA |
 | Personal laptop, in another country | Device and location | Block access |
 
+```text
+  Sign-in attempt
+        │
+        ▼
+ ┌────────────────────────────┐        ┌───────────────────────────────┐
+ │ Conditional Access policy  │        │ Decision                      │
+ │ evaluates the signals:     │ ─────► │  • Allow access               │
+ │  • user and location       │        │  • Require MFA (or another    │
+ │  • device                  │        │    grant control)             │
+ │  • application             │        │  • Block access               │
+ │  • real-time risk          │        └───────────────────────────────┘
+ └────────────────────────────┘
+```
+
 ---
 
 ## Task 3 — Creating a Policy

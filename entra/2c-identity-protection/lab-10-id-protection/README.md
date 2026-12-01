@@ -64,6 +64,12 @@ ID Protection needs **Microsoft Entra ID P2**. It isn't available with the free 
 
 Detections are either **real-time** (caught during the sign-in) or **offline** (found later). Most are **premium**, which means you need P2 to see the full details.
 
+```text
+ Risk detection ──► Risk level ──► Conditional Access ──► Response
+ (real-time or      (Low, Medium,   policy checks the      Sign-in risk → MFA or passwordless MFA
+  offline)           or High)        risk condition        User risk    → risk remediation (secure the account)
+```
+
 ### 2.1 Common sign-in risk detections
 
 | Detection | What it means |

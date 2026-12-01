@@ -59,6 +59,16 @@ A clear lifecycle means:
 
 > A catalog can have many access packages, and an access package can have more than one policy, like one for employees and another for external users.
 
+```text
+ Catalog: SecOps
+ ├── Resources: Cloud Security, SOC, AskBamCoHR, Slack
+ └── Access package: Security Analyst
+       ├── Resource roles: SOC (Member), Slack (User), AskBamCoHR (EndUsers)
+       └── Policy: who can request ─► approval ─► expiration ─► access reviews
+
+ User requests ─► Approver approves ─► Access is added to every resource ─► Access expires or is reviewed
+```
+
 ---
 
 ## Task 3 — Creating a Catalog
@@ -73,7 +83,7 @@ A catalog can be for a whole project, a team, or one set of users. The new catal
 
 ### 3.1 Adding resources to the catalog
 
-**Resources → Add resources.** Catalogs can hold groups and teams, applications, SharePoint sites, and Entra roles (preview, which needs the Entra Suite license). I added two groups (**Cloud Security** and **SOC**) and two apps (**AskBamCoHR** from [Lab 15](../lab-15-app-registration/) and **Slack** from [Lab 16](../lab-16-enterprise-apps/)).
+**Resources → Add resources.** Catalogs can hold groups and teams, applications, SharePoint sites, and Entra roles (preview, which needs the Entra Suite license). I added two groups (**Cloud Security** and **SOC**) and two apps (**AskBamCoHR** from [Lab 15](../../3-workload-identities/lab-15-app-registration/) and **Slack** from [Lab 16](../../3-workload-identities/lab-16-enterprise-apps/)).
 
 ![Add resources to catalog](screenshots/03-add-resources-to-catalog.png)
 
@@ -211,7 +221,7 @@ Without me adding her to anything by hand, Kaitlyn was added to each resource in
 
 ![AskBamCoHR users and groups](screenshots/21-askbamcohr-users-and-groups.png)
 
-> I'd already assigned Kaitlyn to AskBamCoHR with the EndUsers role in [Lab 16](../lab-16-enterprise-apps/), so that one doesn't prove much on its own. The SOC group and Slack show the package doing its job.
+> I'd already assigned Kaitlyn to AskBamCoHR with the EndUsers role in [Lab 16](../../3-workload-identities/lab-16-enterprise-apps/), so that one doesn't prove much on its own. The SOC group and Slack show the package doing its job.
 
 ---
 
@@ -257,7 +267,7 @@ Internal and external **sponsors** (points of contact) can be added too. I left 
 
 ![Connected organization added](screenshots/26-connected-org-added.png)
 
-> For other ways to bring in outside users, like B2B invitations and cross-tenant access, see [Lab 3](../lab-03-external-identities/).
+> For other ways to bring in outside users, like B2B invitations and cross-tenant access, see [Lab 3](../../1-identities/lab-03-external-identities/).
 
 ---
 
@@ -298,4 +308,4 @@ Internal and external **sponsors** (points of contact) can be added too. I left 
 
 > **Note:** Screenshots are from my personal lab tenant. My admin account, my name, the test user's sign-in name, the object IDs, the app IDs, and a correlation ID have been redacted. Kaitlyn Ly is a fictional test account, Bam Co. is a made-up company, and Partner Co. is a test connected organization.
 
-[← Back to Entra ID Labs](../)
+[← Back to Entra ID Labs](../../)
