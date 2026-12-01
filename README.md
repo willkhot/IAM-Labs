@@ -52,6 +52,7 @@ Documenting what I'm learning as I study for SC-300.
 | 15 | [App Registration in Microsoft Entra ID](entra/3-workload-identities/lab-15-app-registration/) | App admin roles, application proxy, application objects vs service principals, multitenant consent flow, registering an app, credentials, optional claims, delegated vs application permissions, admin consent, app roles, manifest, owners |
 | 16 | [Enterprise Apps in Microsoft Entra ID](entra/3-workload-identities/lab-16-enterprise-apps/) | Application ID vs object ID, sign-in/assignment/visibility settings, user assignment with app roles, user and admin consent, permission classifications, application proxy and private network connector, App Gallery, SSO and provisioning, app collections |
 | 17 | [Entitlement Management in Microsoft Entra ID](entra/lab-17-entitlement-management/) | Identity lifecycle, catalogs, access packages, resource roles, request policies, approvals, requestor questions, expiration, access reviews, My Access requests, separation of duties, connected organizations, lifecycle of external users |
+| 18 | [Access Reviews in Microsoft Entra ID](entra/lab-18-access-reviews/) | Access reviews, planning a review, resource vs catalog templates, group review scope, manager reviewers, fallback reviewer, recurrence, auto-apply results, reviewer decision helpers |
 
 ## [Labs](labs/)
 
