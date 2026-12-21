@@ -4,7 +4,7 @@
 
 This is Part 2 of my hybrid identity lab. In [Part 1](../lab-01-hybrid-identity-ad-entra-connect/) I built an on-premises Active Directory domain, `bamco.internal`, on Hyper-V and joined a Windows 11 workstation to it. In this part I connected that domain to my Microsoft Entra ID tenant with **Microsoft Entra Connect Sync**, so users created on-prem show up in the cloud as the same identity.
 
-In the [hybrid identity exercise](../../../entra/1-identities/lab-04-hybrid-identity/) I could only read about this, because I didn't have an on-prem directory. Now I do. I created an OU with three test users and a security group called `St. Louis On Prem Users`, installed Connect Sync on the domain controller, walked through the **Customize** setup, and confirmed the three users landed in Entra ID with **On-premises sync enabled: Yes**.
+In the [hybrid identity exercise](https://github.com/willkhot/SC300-Exercises/tree/main/1-identities/lab-04-hybrid-identity/) I could only read about this, because I didn't have an on-prem directory. Now I do. I created an OU with three test users and a security group called `St. Louis On Prem Users`, installed Connect Sync on the domain controller, walked through the **Customize** setup, and confirmed the three users landed in Entra ID with **On-premises sync enabled: Yes**.
 
 For sign-in I chose **password hash synchronization (PHS)**. I also turned on **Seamless SSO**, **password writeback**, and **group writeback**.
 
@@ -169,7 +169,7 @@ The forest showed up under **Configured directories** with a green check.
 
 This is where the `.internal` problem actually matters. The wizard lists each UPN suffix in AD and whether a matching verified domain exists in Entra. `bamco.internal` shows **Not Added**.
 
-A **verified domain** is a custom domain you've proven you own. You buy a domain from a registrar, add it under **Microsoft Entra ID → Custom domain names**, and create the TXT record Entra gives you in the registrar's DNS. I went through that screen in [exercise 02](../../../entra/1-identities/lab-02-branding-roles-admin-units/). `bamco.internal` can't be verified this way because no registrar sells `.internal` names.
+A **verified domain** is a custom domain you've proven you own. You buy a domain from a registrar, add it under **Microsoft Entra ID → Custom domain names**, and create the TXT record Entra gives you in the registrar's DNS. I went through that screen in [exercise 02](https://github.com/willkhot/SC300-Exercises/tree/main/1-identities/lab-02-branding-roles-admin-units/). `bamco.internal` can't be verified this way because no registrar sells `.internal` names.
 
 ![UPN suffix not added](screenshots/13-entra-sign-in-upn-suffix.png)
 
@@ -210,7 +210,7 @@ Group-based filtering is for pilot deployments, where you only sync members of o
 | Feature | What it does |
 |---|---|
 | Password hash sync | Copies password hashes from AD to Entra ID |
-| Password writeback | When a synced user resets or changes their password in the cloud (like with [SSPR](../../../entra/2a-authentication/lab-07-self-service-password-reset/)), the new password is written back to AD |
+| Password writeback | When a synced user resets or changes their password in the cloud (like with [SSPR](https://github.com/willkhot/SC300-Exercises/tree/main/2a-authentication/lab-07-self-service-password-reset/)), the new password is written back to AD |
 | Group writeback | Writes groups created in Entra ID back to an OU in AD |
 | Exchange hybrid / Exchange Mail Public Folders | Connect on-prem Exchange with Exchange Online. Grayed out for me because there's no Exchange in my domain |
 | Microsoft Entra ID app and attribute filtering | Choose which apps and attributes get synced instead of all of them |

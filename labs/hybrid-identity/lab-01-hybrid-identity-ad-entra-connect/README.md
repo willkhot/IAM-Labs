@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is the first lab I built on my own instead of following a course video. In the [hybrid identity exercise](../../../entra/1-identities/lab-04-hybrid-identity/) I learned how a company connects its on-premises Active Directory to Microsoft Entra ID, but I couldn't try any of it because I didn't have an on-prem setup to practice on. So I built one. I'm still a student learning this, so I kept it simple and used the default settings where I could.
+This is the first lab I built on my own instead of following a course video. In the [hybrid identity exercise](https://github.com/willkhot/SC300-Exercises/tree/main/1-identities/lab-04-hybrid-identity/) I learned how a company connects its on-premises Active Directory to Microsoft Entra ID, but I couldn't try any of it because I didn't have an on-prem setup to practice on. So I built one. I'm still a student learning this, so I kept it simple and used the default settings where I could.
 
 In this part I set up a small company network for my made-up company, **Bam Co.**, on my own PC using Hyper-V. I created two virtual machines, one running Windows Server 2022 and one running Windows 11. I turned the server into a **domain controller** for a new Active Directory domain called `bamco.internal`, then joined the Windows 11 machine to that domain.
 

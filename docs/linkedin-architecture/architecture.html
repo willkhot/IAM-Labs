@@ -1,0 +1,162 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Microsoft Entra ID IAM Lab - Tenant Architecture</title>
+<!--
+  LinkedIn project image: tenant architecture of what is implemented in the Bam Co. lab tenant.
+  Edit boxes when something new is built, then run render.ps1 -> architecture.png
+  Solid border = built/configured. Dashed border = explored in the portal.
+-->
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1600px;height:1010px;font-family:"Segoe UI",Arial,sans-serif;background:#fff;color:#1a2238;padding:26px 30px;position:relative}
+  h1{font-size:44px;font-weight:800;color:#14194d;letter-spacing:-.5px}
+  .sub{font-size:18px;color:#5b6477;margin:2px 0 14px}
+  .layout{display:flex;gap:0;align-items:stretch}
+  .zone{border:2.5px solid #c9d1e0;border-radius:16px;padding:12px 14px 14px;background:#fafbfd}
+  .zone>h2{font-size:17px;font-weight:800;letter-spacing:.3px;color:#14194d;margin-bottom:2px}
+  .zone>.zs{font-size:13px;color:#6b7488;margin-bottom:10px}
+  .tenant{border-color:#2f6fdc;background:#f7faff;flex:1}
+  .tenant>h2{color:#1d4fb8;font-size:20px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .box{border:2.5px solid;border-radius:10px;padding:9px 12px;font-size:13.5px;line-height:1.28;background:#fff}
+  .box.dash{border-style:dashed}
+  .box h3{font-size:16.5px;font-weight:700;color:#14194d;margin-bottom:4px}
+  .box ul{list-style:disc;padding-left:18px;color:#2c354b}
+  .box li{margin:1.5px 0}
+  .box code{font-family:Consolas,monospace;font-size:12.5px;background:#eef1f7;border-radius:4px;padding:0 3px}
+  .blue{border-color:#2f6fdc}.gray{border-color:#6b7488}.purple{border-color:#6d4fd1}.amber{border-color:#e0a000}.green{border-color:#2e9a55}.red{border-color:#d9363e}
+  .blue.f{background:#eef4ff}.gray.f{background:#f3f5f9}.purple.f{background:#f4f0ff}.amber.f{background:#fff8e6}.green.f{background:#edf8f0}.red.f{background:#fff0f0}
+  .mid{width:96px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#2a3350;text-align:center;gap:4px}
+  .mid svg{width:90px;height:16px}
+  .col{display:flex;flex-direction:column;gap:12px}
+  .legend{display:flex;gap:22px;align-items:center;border:2px solid #e3e7ee;border-radius:12px;padding:9px 16px;font-size:14px;color:#3d465c;margin-top:12px;white-space:nowrap}
+  .legend .sw{display:inline-block;width:26px;height:16px;border:2.5px solid;border-radius:5px;vertical-align:middle;margin-right:6px}
+  .note{font-size:12.5px;color:#7a8296;margin-left:auto}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2a3350"/></marker>
+  <marker id="b" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a3350"/></marker>
+</defs></svg>
+
+<h1>Microsoft Entra ID IAM Lab — Tenant Architecture</h1>
+<div class="sub">What I built and configured in my personal Bam Co. tenant while working through SC-300 • fictional identities • on-prem AD, Entra ID, Azure</div>
+
+<div class="layout">
+
+  <div class="zone" style="width:330px;flex:none">
+    <h2>ON-PREMISES (HYPER-V)</h2><div class="zs">Hybrid identity lab • domain <code>bamco.internal</code></div>
+    <div class="col">
+      <div class="box gray f"><h3>BAM-DC01</h3><ul><li>Windows Server 2022</li><li>AD DS + DNS, new forest</li><li>Runs Entra Connect Sync</li></ul></div>
+      <div class="box gray f"><h3>BAM-WS01</h3><ul><li>Windows 11 Enterprise</li><li>Domain-joined workstation</li></ul></div>
+      <div class="box blue f"><h3>OU: Entra Connect Sync</h3><ul>
+        <li>Jerry Jones (Sales)</li><li>Phil Palleto (Finance)</li><li>Sally Salzo (HR)</li>
+        <li>Group: <code>St. Louis On Prem Users</code></li></ul></div>
+      <div class="box amber f"><h3>Sync settings</h3><ul>
+        <li>Password hash sync</li><li>Seamless SSO</li><li>Password + group writeback</li><li>OU filtering to one OU</li></ul></div>
+    </div>
+  </div>
+
+  <div class="mid">
+    <svg viewBox="0 0 90 16"><line x1="3" y1="8" x2="82" y2="8" stroke="#2a3350" stroke-width="2.5" marker-end="url(#a)"/></svg>
+    Entra Connect<br>Sync
+    <svg viewBox="0 0 90 16" style="margin-top:4px"><line x1="3" y1="8" x2="82" y2="8" stroke="#2a3350" stroke-width="2.5" marker-end="url(#a)"/></svg>
+    <div style="font-weight:500;font-size:12px;color:#6b7488">users, group</div>
+  </div>
+
+  <div class="zone tenant">
+    <h2>MICROSOFT ENTRA ID TENANT — Bam Co. (Entra ID P2)</h2><div class="zs">Custom domain, company branding, tenant and user settings</div>
+    <div class="grid">
+
+      <div class="box blue f"><h3>Users &amp; groups</h3><ul>
+        <li>Cloud members, synced users, B2B guest</li>
+        <li>Dynamic and assigned security groups</li>
+        <li><code>SSPR Users</code> group</li>
+        <li>Group-based licensing</li>
+        <li>Custom attribute set (clearance level)</li></ul></div>
+
+      <div class="box purple f"><h3>Roles &amp; administrative units</h3><ul>
+        <li>Roles assigned to user, via role, and via role-assignable group</li>
+        <li>Custom Entra role</li>
+        <li>St. Louis administrative unit, scoped User Administrator (Ben Miller)</li></ul></div>
+
+      <div class="box dash blue f"><h3>External identities</h3><ul>
+        <li>B2B guest invited with a role</li>
+        <li>Cross-tenant access settings</li>
+        <li>Identity providers, collaboration settings</li></ul></div>
+
+      <div class="box amber f"><h3>Authentication</h3><ul>
+        <li>Authentication methods policies, MFA registration campaign</li>
+        <li>Microsoft Authenticator and device-bound passkey</li>
+        <li>SSPR scoped to <code>SSPR Users</code></li>
+        <li>Banned passwords, smart lockout (3)</li></ul></div>
+
+      <div class="box purple f"><h3>Conditional Access</h3><ul>
+        <li><code>SC-300-pol1</code> for a test user</li>
+        <li>High user-risk and sign-in-risk policies</li>
+        <li>Auth context <code>c1</code> + <b>PIM - GA Activation</b> policy (phishing-resistant MFA)</li>
+        <li>Named locations, terms of use, auth strengths (explored)</li></ul></div>
+
+      <div class="box amber f"><h3>PIM</h3><ul>
+        <li>Global Administrator eligible only</li>
+        <li>3-hour activation, auth context <code>c1</code></li>
+        <li>Break-glass account excluded</li></ul></div>
+
+      <div class="box red f"><h3>Identity Protection</h3><ul>
+        <li>User risk and sign-in risk policies</li>
+        <li>Risk detections and reports</li></ul></div>
+
+      <div class="box dash red f"><h3>Defender for Identity</h3><ul>
+        <li>Defender portal, sensor activation</li>
+        <li>Honeytoken tagging</li></ul></div>
+
+      <div class="box gray f"><h3>Defender for Cloud Apps</h3><ul>
+        <li>Cloud discovery from uploaded logs</li>
+        <li>App risk scores, unsanctioned tagging</li></ul></div>
+
+      <div class="box blue f" style="grid-column:span 2"><h3>Applications</h3><ul>
+        <li><b>AskBamCoHR</b> app registration: single tenant, web redirect, secrets, optional claims, delegated and application permissions</li>
+        <li>App roles <code>Analyst</code> (Task.Write) and <code>EndUsers</code> (Task.Read)</li>
+        <li>Enterprise app: assignment required, user and admin consent settings, <code>SecOps Apps</code> collection in My Apps</li></ul></div>
+
+      <div class="box gray f"><h3>Monitoring</h3><ul>
+        <li>Sign-in logs: CA, MFA, risk</li>
+        <li>Audit logs: actor, target, action</li>
+        <li>Registration and usage reports</li></ul></div>
+    </div>
+  </div>
+
+  <div class="mid">
+    <svg viewBox="0 0 90 16"><line x1="6" y1="8" x2="84" y2="8" stroke="#2a3350" stroke-width="2.5" marker-start="url(#b)" marker-end="url(#a)"/></svg>
+    Entra roles<br>+ Azure RBAC<br>+ identities
+  </div>
+
+  <div class="zone" style="width:300px;flex:none">
+    <h2>AZURE SUBSCRIPTION</h2><div class="zs">Resource access for workloads</div>
+    <div class="col">
+      <div class="box green f"><h3>RG: SC-300demo</h3><ul>
+        <li>User-assigned managed identity <code>MI1</code></li>
+        <li>VM <code>sc300-demo</code> using the identity</li>
+        <li>Custom role <b>Special Resource Admin</b></li></ul></div>
+      <div class="box green f"><h3>RG: sc-300-demo</h3><ul>
+        <li>Key Vault <code>KV1appli</code></li>
+        <li>Secret <code>AppServerAccess</code></li>
+        <li>RBAC: Key Vault Administrator, Secrets User, Reader</li>
+        <li>Soft delete, purge protection</li></ul></div>
+      <div class="box green f"><h3>Azure RBAC</h3><ul>
+        <li>Owner, Contributor, Reader, User Access Administrator</li>
+        <li>Scope: subscription, group, resource</li>
+        <li>Global Admin elevation</li></ul></div>
+    </div>
+  </div>
+</div>
+
+<div class="legend"><b style="color:#14194d;font-size:16px">Legend</b>
+  <span><span class="sw" style="border-color:#6b7488;background:#f3f5f9"></span>Solid: built / configured</span>
+  <span><span class="sw" style="border-color:#6b7488;border-style:dashed;background:#f3f5f9"></span>Dashed: explored in the portal</span>
+  <span><span class="sw" style="border-color:#2f6fdc;background:#eef4ff"></span>Identity</span>
+  <span><span class="sw" style="border-color:#6d4fd1;background:#f4f0ff"></span>Policy / privilege</span>
+  <span><span class="sw" style="border-color:#e0a000;background:#fff8e6"></span>Authentication</span>
+  <span><span class="sw" style="border-color:#2e9a55;background:#edf8f0"></span>Azure</span>
+  <span><span class="sw" style="border-color:#d9363e;background:#fff0f0"></span>Protection</span>
+  <span class="note">Fictional lab identities only; tenant details omitted.</span>
+</div>
+</body></html>
