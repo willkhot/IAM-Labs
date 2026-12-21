@@ -77,6 +77,7 @@ Labs I build on my own from what I learned in the course exercises.
 | # | Lab | Topics |
 |---|---|---|
 | 03 | [Zero Trust Privileged Access: Entra PIM + Phishing-Resistant MFA](labs/privileged-access/lab-03-pim-phishing-resistant-mfa/) | PIM just-in-time Global Admin, authentication context, Conditional Access, authentication strength, device-bound passkey, break glass, log validation |
+| 04 | [Just-in-Time Access for AI Agent Administration: Agent ID Administrator with PIM + MFA](labs/privileged-access/lab-04-agent-id-admin-pim-mfa/) | Agent ID Administrator, role-assignable groups, eligible group assignment, authentication context, Conditional Access sign-in frequency, negative testing, diagnostic settings, Log Analytics, KQL |
 
 > For IAM on AWS, see [Introduction to AWS IAM](https://github.com/willkhot/Cloud-Labs/tree/main/aws/lab-01-intro-to-iam) in my Cloud Labs.
 
