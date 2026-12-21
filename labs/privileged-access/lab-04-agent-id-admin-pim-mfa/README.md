@@ -252,6 +252,14 @@ Global Administrator activation ([Lab 3](../lab-03-pim-phishing-resistant-mfa/))
 
 ---
 
+## What I'll Try Next
+
+- [ ] **Manage a live agent.** I proved access through the Agents pages, not by managing an actual agent identity. Next I want to deploy a test agent identity and manage it after activating the role, so the before/after test uses a real agent.
+- [ ] **Require phishing-resistant MFA for this role.** Agent ID Administrator uses standard MFA. Every privileged role should require phishing-resistant MFA, so I'll switch the `c2` policy's authentication strength to match Global Administrator.
+- [ ] **Alert on activations.** KQL finds the events, but nothing notifies anyone. A Log Analytics alert rule on PIM activations would finish the detection side.
+
+---
+
 ## Cleanup
 
 Capture all evidence first, then in this order:
